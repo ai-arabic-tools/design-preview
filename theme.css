@@ -437,3 +437,17 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
   .wrap{padding-inline:16px !important}
   html,body{overflow-x:hidden}
 }
+
+/* ===== round 15: comparison table becomes cards on phones ===== */
+.cmpwrap{overflow-x:auto}
+@media (max-width:640px){
+  .cmpwrap{overflow:visible !important}
+  .cmp,.cmp tbody,.cmp tr,.cmp td{display:block !important; width:auto !important}
+  .cmp thead{display:none !important}
+  .cmp tr{border:1px solid var(--line) !important; border-radius:14px; padding:12px !important; margin:0 0 14px !important; background:var(--surface) !important}
+  .cmp td{border:0 !important; padding:6px 0 !important; display:flex !important; justify-content:space-between; align-items:flex-start; gap:12px; text-align:start}
+  .cmp td::before{content:attr(data-l); color:var(--muted); font-size:12px; flex:0 0 40%; line-height:1.5}
+  .cmp td:first-child{font-size:16px; border-bottom:1px solid var(--line) !important; margin-bottom:6px; padding-bottom:8px !important}
+  .cmp td:first-child::before{content:""; flex:0 0 0}
+  .cmp td small{color:var(--muted)}
+}
