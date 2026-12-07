@@ -377,3 +377,14 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
 .chip:hover,.seg-btn:hover{box-shadow:0 4px 14px rgba(0,0,0,.35); border-color:var(--line-strong)}
 @media (max-width:1024px){.layout{grid-template-columns:1fr !important}.side{width:auto !important; min-width:0 !important; position:static !important; max-height:none !important}}
 @media (max-width:640px){.grid{grid-template-columns:1fr !important}}
+
+/* ===== round 9: sidebar order + card clipping ===== */
+.side .searchrow{display:block !important}
+.side .searchrow .input-wrap{margin:0 0 8px !important}
+.side .searchrow .seg{display:grid !important; grid-template-columns:1fr 1fr; gap:6px; margin:0}
+.side .chips{display:flex !important; flex-wrap:wrap !important; gap:6px !important; max-height:190px !important; overflow:auto !important; margin:10px 0 0 !important}
+.side .filters2{margin-top:10px !important}
+.card{min-height:0 !important; overflow:hidden}
+.card .limits{max-height:none !important; display:-webkit-box !important; -webkit-line-clamp:2 !important; -webkit-box-orient:vertical !important; overflow:hidden !important}
+.card .desc{margin-bottom:2px}
+.card .meta-row,.card .card-foot{margin-top:auto}
