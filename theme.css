@@ -356,3 +356,24 @@ html[data-theme="gold"] .kind.ar{background:rgba(201,162,39,.18) !important; col
 html[data-theme="gold"] .hero h1 span{color:#e6c65f}
 html[data-theme="gold"] .themebtn .dot{background:#c9a227}
 .sw.gold{background:linear-gradient(135deg,#c9a227 50%,#0b0b0c 50%)}
+
+/* ===== round 8: strict 12-col rhythm, 1280 max, strong hover ===== */
+.wrap{max-width:1280px !important; margin-inline:auto !important; padding-inline:24px !important}
+.layout{grid-template-columns:280px minmax(0,1fr) !important; gap:24px !important; align-items:start !important; margin-top:24px !important}
+.hero{max-height:380px !important; padding-block:32px 24px !important}
+.hero h1{font-size:clamp(24px,2vw,32px) !important; margin:0 0 8px !important}
+.hero .sub{font-size:15px !important; line-height:1.7 !important; margin:0 0 16px !important}
+.hero .stats{margin-top:0 !important; display:flex; flex-wrap:wrap; gap:12px}
+.side{width:280px !important; min-width:280px !important}
+.side .chips{max-height:240px !important; overflow:auto !important}
+.grid{grid-template-columns:repeat(auto-fill,minmax(212px,1fr)) !important; gap:24px !important; align-items:stretch}
+.card{height:100%; display:flex; flex-direction:column; transition:transform 170ms cubic-bezier(.2,.7,.3,1), box-shadow 170ms ease, border-color 170ms ease}
+.card .desc{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.card .logo img,.card .logo{transition:transform 170ms cubic-bezier(.2,.7,.3,1)}
+.card:hover,.card:focus-within{transform:translateY(-2px) !important; border-color:var(--accent) !important; box-shadow:0 14px 34px rgba(0,0,0,.45), 0 2px 6px rgba(0,0,0,.35) !important}
+.card:hover .logo img,.card:focus-within .logo img{transform:scale(1.14) !important}
+.go,.chip,.seg-btn,.qlink,.recitem{transition:background 160ms ease, color 160ms ease, box-shadow 160ms ease, transform 160ms ease}
+.go:hover{filter:brightness(1.1); box-shadow:0 6px 18px rgba(201,162,39,.35); transform:translateY(-1px)}
+.chip:hover,.seg-btn:hover{box-shadow:0 4px 14px rgba(0,0,0,.35); border-color:var(--line-strong)}
+@media (max-width:1024px){.layout{grid-template-columns:1fr !important}.side{width:auto !important; min-width:0 !important; position:static !important; max-height:none !important}}
+@media (max-width:640px){.grid{grid-template-columns:1fr !important}}
