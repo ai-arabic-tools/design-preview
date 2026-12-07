@@ -103,6 +103,11 @@
         if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
       });
     }, { rootMargin: '120px 0px' });
+    setTimeout(function () {
+      document.querySelectorAll('.reveal:not(.in)').forEach(function (el) {
+        if (el.getBoundingClientRect().top < window.innerHeight * 2.2) el.classList.add('in');
+      });
+    }, 900);
     function arm() {
       document.querySelectorAll('.grid > .card, .idx > a, .reclist > *').forEach(function (el, i) {
         if (el.classList.contains('reveal')) return;
