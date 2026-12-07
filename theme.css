@@ -388,3 +388,13 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
 .card .limits{max-height:none !important; display:-webkit-box !important; -webkit-line-clamp:2 !important; -webkit-box-orient:vertical !important; overflow:hidden !important}
 .card .desc{margin-bottom:2px}
 .card .meta-row,.card .card-foot{margin-top:auto}
+
+/* ===== round 10: card anatomy (header / body / footer) ===== */
+.card{display:flex !important; flex-direction:column !important; gap:8px !important; padding:12px !important; overflow:visible !important; align-self:stretch}
+.card .card-top{flex:0 0 auto; margin:0 !important}
+.card .desc{flex:0 0 auto; margin:0 !important; display:-webkit-box !important; -webkit-line-clamp:2 !important; -webkit-box-orient:vertical !important; overflow:hidden}
+.card .limits{flex:0 0 auto; margin:0 !important; padding:6px 8px !important; display:-webkit-box !important; -webkit-line-clamp:2 !important; -webkit-box-orient:vertical !important; overflow:hidden; text-overflow:ellipsis; max-height:none !important}
+.card .meta-row{flex:0 0 auto; position:static !important; display:flex !important; align-items:center; flex-wrap:wrap; gap:6px; margin-top:auto !important}
+.card .meta-row .added,.card .added{position:static !important; inset:auto !important; margin:0 !important}
+.card .card-foot{flex:0 0 auto; display:flex !important; align-items:center; justify-content:space-between; gap:8px; border-top:1px solid var(--line); padding-top:8px; margin-top:6px}
+.card .card-foot .go{margin-inline-start:auto}
