@@ -14,29 +14,51 @@
   --t-fast:140ms cubic-bezier(.2,.7,.3,1);
   --t-med:240ms cubic-bezier(.2,.7,.3,1);
 
-  /* ألوان الثيم الفاتح (الافتراضي) */
-  --bg:#f6f5f2;
-  --bg-2:#efeee9;
-  --surface:#ffffff;
-  --surface-2:#fbfaf8;
-  --ink:#15181f;
-  --muted:#5a6473;
-  --line:#e3e0d8;
-  --line-strong:#cfcabf;
-  --accent:#1f5fd6;
-  --accent-soft:#e8effc;
-  --accent-ink:#12408f;
-  --ok:#0e9f6e;
-  --warn:#b45309;
-  --warn-soft:#fdf3e3;
-  --star:#e8a317;
+  /* ألوان الثيم الافتراضي: أسود وذهبي */
+  --bg:#0b0b0c;
+  --bg-2:#111113;
+  --surface:#151517;
+  --surface-2:#1c1c1f;
+  --ink:#f6efe2;
+  --muted:#bdb19a;
+  --line:#2b2721;
+  --line-strong:#413a2c;
+  --accent:#c9a227;
+  --accent-soft:#241f12;
+  --accent-ink:#e6c65f;
+  --ok:#5fd98b;
+  --warn:#f5c451;
+  --warn-soft:#2a2313;
+  --star:#e6c65f;
+  --ring:rgba(201,162,39,.55);
+  --sh-1:0 1px 2px rgba(0,0,0,.55), 0 1px 3px rgba(0,0,0,.45);
+  --sh-2:0 6px 20px rgba(0,0,0,.5), 0 1px 3px rgba(0,0,0,.4);
+  --sh-3:0 22px 52px rgba(0,0,0,.6), 0 2px 6px rgba(0,0,0,.4);
+  --mesh-1:rgba(201,162,39,.14);
+  --mesh-2:rgba(201,162,39,.07);
+  --grid:rgba(255,255,255,.045);
+}
+
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg-2:#efeee9; --surface:#ffffff; --surface-2:#fbfaf8;
+  --ink:#15181f; --muted:#5a6473; --line:#e3e0d8; --line-strong:#cfcabf;
+  --accent:#1f5fd6; --accent-soft:#e8effc; --accent-ink:#12408f;
+  --ok:#0e9f6e; --warn:#b45309; --warn-soft:#fdf3e3; --star:#e8a317;
   --ring:rgba(31,95,214,.45);
   --sh-1:0 1px 2px rgba(20,24,32,.06), 0 1px 3px rgba(20,24,32,.05);
   --sh-2:0 4px 14px rgba(20,24,32,.08), 0 1px 3px rgba(20,24,32,.05);
   --sh-3:0 18px 44px rgba(20,24,32,.14), 0 2px 6px rgba(20,24,32,.06);
-  --mesh-1:rgba(31,95,214,.10);
-  --mesh-2:rgba(14,159,110,.09);
-  --grid:rgba(20,24,32,.045);
+  --mesh-1:rgba(31,95,214,.10); --mesh-2:rgba(14,159,110,.09); --grid:rgba(20,24,32,.045);
+}
+
+html[data-theme="gold"]{
+  --bg:#0b0b0c; --bg-2:#111113; --surface:#151517; --surface-2:#1c1c1f;
+  --ink:#f6efe2; --muted:#bdb19a; --line:#2b2721; --line-strong:#413a2c;
+  --accent:#c9a227; --accent-soft:#241f12; --accent-ink:#e6c65f;
+  --ok:#5fd98b; --warn:#f5c451; --warn-soft:#2a2313; --star:#e6c65f;
+  --ring:rgba(201,162,39,.55);
+  --sh-1:0 1px 2px rgba(0,0,0,.55); --sh-2:0 6px 20px rgba(0,0,0,.5); --sh-3:0 22px 52px rgba(0,0,0,.6);
+  --mesh-1:rgba(201,162,39,.14); --mesh-2:rgba(201,162,39,.07); --grid:rgba(255,255,255,.045);
 }
 
 /* غامق */
@@ -81,19 +103,6 @@ html[data-theme="violet"]{
   --ring:rgba(109,40,217,.4);
   --sh-1:0 1px 2px rgba(27,20,48,.06); --sh-2:0 5px 16px rgba(27,20,48,.09); --sh-3:0 18px 40px rgba(27,20,48,.14);
   --mesh-1:rgba(109,40,217,.12); --mesh-2:rgba(236,72,153,.07); --grid:rgba(27,20,48,.04);
-}
-
-/* لو المستخدم مش مختار ثيم، نتبع نظام التشغيل */
-@media (prefers-color-scheme: dark){
-  html:not([data-theme]){
-    --bg:#0d1015; --bg-2:#12161d; --surface:#151a22; --surface-2:#1a2029;
-    --ink:#e9edf5; --muted:#9aa4b3; --line:#232b36; --line-strong:#333d4b;
-    --accent:#6aa6ff; --accent-soft:#16233a; --accent-ink:#a9c8ff;
-    --ok:#34d399; --warn:#fbbf24; --warn-soft:#2a2313; --star:#fbbf24;
-    --ring:rgba(106,166,255,.5);
-    --sh-1:0 1px 2px rgba(0,0,0,.5); --sh-2:0 6px 18px rgba(0,0,0,.45); --sh-3:0 20px 48px rgba(0,0,0,.55);
-    --mesh-1:rgba(106,166,255,.13); --mesh-2:rgba(52,211,153,.10); --grid:rgba(255,255,255,.05);
-  }
 }
 
 /* ---------- 2. الأساس ---------- */
@@ -333,3 +342,17 @@ td,th{border-color:var(--line) !important}
 .card .logo img,.card .logo{width:34px; height:34px}
 @media (max-width:1024px){.grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
 @media (max-width:640px){.grid{grid-template-columns:1fr !important}}
+
+/* ===== أسود وذهبي: تفاصيل مقروءة ===== */
+html[data-theme="gold"] .go,
+html[data-theme="gold"] .chip.active,
+html[data-theme="gold"] .seg-btn.active,
+html[data-theme="gold"] .pill.active{color:#100e08 !important}
+html[data-theme="gold"] .badge.free{background:rgba(95,217,139,.16) !important; color:#7ff0a5 !important}
+html[data-theme="gold"] .badge.limited{background:rgba(245,196,81,.16) !important; color:#f7d07a !important}
+html[data-theme="gold"] .badge.trial{background:rgba(201,162,39,.18) !important; color:#e6c65f !important}
+html[data-theme="gold"] .kind.eg{background:rgba(95,217,139,.16) !important; color:#7ff0a5 !important}
+html[data-theme="gold"] .kind.ar{background:rgba(201,162,39,.18) !important; color:#e6c65f !important}
+html[data-theme="gold"] .hero h1 span{color:#e6c65f}
+html[data-theme="gold"] .themebtn .dot{background:#c9a227}
+.sw.gold{background:linear-gradient(135deg,#c9a227 50%,#0b0b0c 50%)}

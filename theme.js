@@ -1,6 +1,7 @@
 (function () {
   var KEY = 'ai_tools_theme';
   var THEMES = [
+    ['gold', 'أسود وذهبي'],
     ['light', 'فاتح'],
     ['dark', 'غامق'],
     ['midnight', 'أزرق داكن'],
@@ -18,8 +19,9 @@
     } catch (e) { return null; }
   }
 
-  var current = fromURL() || saved || null;
+  var current = fromURL() || saved || 'gold';
   function apply(t, persist) {
+    if (t === 'auto') t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
     current = t;
     if (t) root.setAttribute('data-theme', t); else root.removeAttribute('data-theme');
     if (persist) { try { localStorage.setItem(KEY, t); } catch (e) {} }
@@ -52,7 +54,7 @@
         return '<button type="button" class="titem" role="menuitemradio" data-theme="' + t[0] + '" aria-checked="false">' +
           '<span class="sw ' + t[0] + '"></span><span>' + t[1] + '</span></button>';
       }).join('') +
-      '<button type="button" class="titem" role="menuitemradio" data-theme="" aria-checked="false">' +
+      '<button type="button" class="titem" role="menuitemradio" data-theme="auto" aria-checked="false">' +
       '<span class="sw" style="background:linear-gradient(135deg,#f6f5f2 50%,#0d1015 50%)"></span><span>تلقائي (حسب النظام)</span></button>' +
       '</div>';
     var top = document.querySelector('.top');
