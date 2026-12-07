@@ -60,7 +60,8 @@
     var top = document.querySelector('.top') || document.querySelector('.sitenav');
     if (top) {
       toggle.style.marginInlineStart = 'auto';
-      top.appendChild(toggle);
+      if (top.tagName === 'P') { top.parentNode.insertBefore(toggle, top.nextSibling); }
+      else { top.appendChild(toggle); }
     } else {
       toggle.style.position = 'fixed';
       toggle.style.insetInlineEnd = '16px';
