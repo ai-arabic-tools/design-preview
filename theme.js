@@ -23,6 +23,11 @@
     current = t;
     if (t) root.setAttribute('data-theme', t); else root.removeAttribute('data-theme');
     if (persist) { try { localStorage.setItem(KEY, t); } catch (e) {} }
+    try {
+      var u = new URL(location.href);
+      if (t) u.searchParams.set('theme', t); else u.searchParams.delete('theme');
+      history.replaceState(null, '', u.pathname + (u.search || '') + u.hash);
+    } catch (e) {}
     var btn = document.querySelector('.themebtn .tlabel');
     if (btn) {
       var name = (THEMES.filter(function (x) { return x[0] === t; })[0] || ['', 'تلقائي'])[1];

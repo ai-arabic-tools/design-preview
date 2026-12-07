@@ -479,6 +479,8 @@ footer p{margin:0 0 6px;font-size:13px}
     if (state.eg) p.set('eg', '1');
     if (state.fav) p.set('fav', '1');
     if (state.ar !== 'all') p.set('ar', state.ar);
+    const th = new URLSearchParams(location.search).get('theme');
+    if (th) p.set('theme', th);
     const qs = p.toString();
     const next = location.pathname + (qs ? '?' + qs : '');
     if (location.pathname + location.search !== next){
