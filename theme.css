@@ -242,3 +242,21 @@ input[type="search"]:focus,select:focus{outline:none; border-color:var(--accent)
   .side .chips{max-height:240px}
   .side .filters2{margin-top:var(--s2)}
 }
+
+/* ---------- 7. تلميع الديسكتوب ---------- */
+@media (min-width:1024px){
+  .hero{padding-block:var(--s5) var(--s4) !important}
+  .hero h1{font-size:clamp(30px,3.2vw,42px)}
+  .hero .sub{max-width:74ch; font-size:var(--f-lg); color:var(--muted)}
+  .hero .stats{margin-top:var(--s4)}
+  .stat{padding:var(--s3) var(--s4)}
+  .sitenav{margin-top:var(--s3)}
+  .qlink{display:inline-flex; margin-top:var(--s2)}
+  main.wrap{padding-top:var(--s5)}
+  .toolbar{display:flex; align-items:baseline; justify-content:space-between; gap:var(--s4)}
+  .toolbar .hint{color:var(--muted); font-size:var(--f-sm)}
+}
+@media (min-width:1024px){
+  .side{max-height:calc(100vh - 24px)}
+  .side .chips{max-height:200px}
+}
