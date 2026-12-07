@@ -570,3 +570,9 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
   .hero .sitenav a:first-of-type{margin-inline-start:auto !important}
   .hero .sub{line-height:1.62 !important; padding-bottom:1px}
 }
+
+/* ===== round 26: no empty label rows in comparison cards, bigger salawat close ===== */
+@media (max-width:640px){
+  .cmp td:empty{display:none !important}
+}
+#salawat-close{width:44px !important; height:44px !important; min-width:44px !important; min-height:44px !important; font-size:22px !important; display:flex; align-items:center; justify-content:center}
