@@ -563,3 +563,10 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
   /* hero paragraph wraps in full, no ellipsis, no clamp */
   .hero .sub{display:block !important; -webkit-line-clamp:none !important; -webkit-box-orient:initial !important; overflow:visible !important; max-height:none !important; text-overflow:clip !important; font-size:12px !important; line-height:1.55 !important; margin:0 0 8px !important}
 }
+
+/* ===== round 25: pill on the right of the nav row (same corner as tool pages) ===== */
+@media (max-width:640px){
+  .hero .sitenav .themetoggle{order:-1 !important; margin:0 !important; margin-inline-start:0 !important; margin-inline-end:0 !important}
+  .hero .sitenav a:first-of-type{margin-inline-start:auto !important}
+  .hero .sub{line-height:1.62 !important; padding-bottom:1px}
+}
