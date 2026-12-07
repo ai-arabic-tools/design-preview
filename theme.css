@@ -549,3 +549,11 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
   .side{padding:8px !important; gap:6px !important}
   .totop{width:44px !important; height:44px !important; bottom:10px !important; right:10px !important}
 }
+
+/* ===== round 21: nav links and the theme pill share one row ===== */
+@media (max-width:640px){
+  .hero .sitenav{display:flex !important; align-items:center; gap:8px !important; flex-wrap:nowrap !important; margin:2px 0 0 !important}
+  .hero .sitenav .themetoggle{margin:0 0 0 auto !important; flex:0 0 auto}
+  .hero .sitenav .themebtn{min-height:40px !important; padding:0 10px !important}
+  .hero .qlink{margin:4px 0 0 !important; min-height:40px !important}
+}
