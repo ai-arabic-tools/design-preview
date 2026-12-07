@@ -57,10 +57,11 @@
       '<button type="button" class="titem" role="menuitemradio" data-theme="auto" aria-checked="false">' +
       '<span class="sw" style="background:linear-gradient(135deg,#f6f5f2 50%,#0d1015 50%)"></span><span>تلقائي (حسب النظام)</span></button>' +
       '</div>';
-    var top = document.querySelector('.top');
+    var top = document.querySelector('.top') || document.querySelector('.sitenav');
     if (top) {
       toggle.style.marginInlineStart = 'auto';
-      top.appendChild(toggle);
+      if (top.tagName === 'P') { top.parentNode.insertBefore(toggle, top.nextSibling); }
+      else { top.appendChild(toggle); }
     } else {
       toggle.style.position = 'fixed';
       toggle.style.insetInlineEnd = '16px';
