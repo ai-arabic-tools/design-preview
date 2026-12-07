@@ -308,3 +308,5 @@ input[type="search"]:focus,select:focus{outline:none; border-color:var(--accent)
 .step,.rec,.idx a{background:var(--surface) !important;border-color:var(--line) !important;color:var(--ink)}
 th{background:var(--surface-2) !important;color:var(--muted) !important}
 td,th{border-color:var(--line) !important}
+
+.hero{background-color:var(--surface) !important; background-image:radial-gradient(900px 380px at 85% -10%, var(--mesh-1), transparent 62%),radial-gradient(700px 320px at 10% 0%, var(--mesh-2), transparent 58%) !important}
