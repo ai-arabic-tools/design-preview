@@ -101,7 +101,7 @@
         <span class="caret">▾</span>
       </button>
       <div class="recpanel" id="recpanel" hidden>
-        <input id="recq" type="search" placeholder="ابحث باسم القارئ… (٢٤٤ قارئ)" autocomplete="off">
+        <input id="recq" type="search" placeholder="ابحث باسم القارئ…" autocomplete="off">
         <div class="rechint" id="rechint">افتح القائمة لتحميل القراء</div>
         <div class="reclist" id="reclist" role="listbox" aria-label="قائمة القراء"></div>
       </div>
@@ -230,7 +230,14 @@
         '<span class="recavatar">'+(r.name||"؟").trim().charAt(0)+'</span>'+
         '<span class="rinfo"><b>'+r.name+'</b><small>'+sub+'</small></span>'+badge+'</button>';
     }).join("");
-    recHint.textContent = VIEW.length + " قارئ" + (SHOWN < VIEW.length ? " · اسحب لتحميل الباقي" : "");
+    var uniq = {}, fullN = 0;
+    VIEW.forEach(function(r){
+      uniq[(r.base || r.name)] = 1;
+      if (r.kind === "cdn" || ((r.surahs || []).length >= 114)) fullN++;
+    });
+    var nq = Object.keys(uniq).length;
+    recQ.placeholder = "ابحث باسم القارئ… (" + nq + " قارئ)";
+    recHint.textContent = nq + " قارئ · " + fullN + " تلاوة كاملة (١١٤ سورة)" + (SHOWN < VIEW.length ? " · اسحب لتحميل الباقي" : "");
   }
   function applyFilter(){
     var q = norm(recQ.value);
@@ -245,10 +252,18 @@
       if (!ms.length) return;
       var multi = ms.length > 1;
       ms.forEach(function(m, i){
-        ALL.push({kind:"mp3", id:r.id + "-" + i, name: r.name + (multi ? " — " + (m.type||"مرتل") : ""),
+        ALL.push({kind:"mp3", id:r.id + "-" + i, base:r.name, name: r.name + (multi ? " — " + (m.type||"مرتل") : ""),
                   type:m.type || "مرتل", server:m.server, surahs:m.surahs || [], rewaya:m.rewaya || ""});
       });
     });
+    var byKey = {}, order = [];
+    ALL.forEach(function(r){
+      var k = (r.base || r.name) + "|" + (r.type || "");
+      var prev = byKey[k];
+      if (!prev){ byKey[k] = r; order.push(k); }
+      else if (((r.surahs || []).length) > ((prev.surahs || []).length)){ byKey[k] = r; }
+    });
+    ALL = order.map(function(k){ return byKey[k]; });
   }
   function loadReciters(){
     if (LOADED || LOADING) return;
