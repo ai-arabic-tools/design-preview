@@ -427,3 +427,13 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
   .sitenav{font-size:12.5px}
   .themebtn{font-size:12px !important}
 }
+
+/* ===== round 14: mobile header flow, no floating theme pill ===== */
+@media (max-width:640px){
+  .top{display:flex !important; flex-wrap:wrap !important; align-items:center !important; gap:8px !important; padding:8px 12px !important}
+  .themetoggle{position:relative !important; margin:0 !important; flex:0 0 auto}
+  .themebtn{white-space:nowrap}
+  .themepanel{position:absolute !important; inset-inline-start:0 !important; inset-inline-end:auto !important; max-width:min(92vw,320px) !important; z-index:80}
+  .wrap{padding-inline:16px !important}
+  html,body{overflow-x:hidden}
+}
