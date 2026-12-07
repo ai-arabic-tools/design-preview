@@ -550,3 +550,16 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
   .totop{width:44px !important; height:44px !important; bottom:10px !important; right:10px !important}
 }
 
+
+/* ===== round 24: pill sits in the nav row on every page, hero text never clipped ===== */
+@media (max-width:640px){
+  .hero .sitenav{display:flex !important; align-items:center; gap:6px !important; flex-wrap:nowrap !important; margin:4px 0 0 !important; overflow:hidden}
+  .hero .sitenav a{font-size:11px !important; padding:2px 6px !important; white-space:nowrap !important; min-height:0 !important; border-radius:8px !important}
+  .hero .sitenav span{font-size:10px !important; opacity:.6}
+  .hero .sitenav .themetoggle{margin:0 0 0 auto !important; margin-inline-start:auto !important; flex:0 0 auto !important; display:block !important}
+  .hero .sitenav .themebtn{min-height:40px !important; padding:0 10px !important; font-size:11.5px !important; gap:5px !important; white-space:nowrap}
+  .hero .sitenav .themebtn .dot{width:11px; height:11px}
+
+  /* hero paragraph wraps in full, no ellipsis, no clamp */
+  .hero .sub{display:block !important; -webkit-line-clamp:none !important; -webkit-box-orient:initial !important; overflow:visible !important; max-height:none !important; text-overflow:clip !important; font-size:12px !important; line-height:1.55 !important; margin:0 0 8px !important}
+}
