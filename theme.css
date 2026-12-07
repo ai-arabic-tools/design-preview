@@ -591,3 +591,11 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
 
 /* ===== round 30: language cells stay on one line in the desktop table ===== */
 .cmp td a{white-space:nowrap}
+
+/* ===== round 32: nav row fits with the new "مهام" link ===== */
+@media (max-width:640px){
+  .hero .sitenav{gap:4px !important}
+  .hero .sitenav a{padding:2px 4px !important; font-size:10.8px !important}
+  .hero .sitenav .themebtn{padding:0 8px !important; font-size:11px !important; gap:4px !important}
+  .hero .sitenav .themebtn .dot{width:10px; height:10px}
+}
