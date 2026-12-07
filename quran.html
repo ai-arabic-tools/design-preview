@@ -230,14 +230,14 @@
         '<span class="recavatar">'+(r.name||"؟").trim().charAt(0)+'</span>'+
         '<span class="rinfo"><b>'+r.name+'</b><small>'+sub+'</small></span>'+badge+'</button>';
     }).join("");
-    var uniq = {}, fullN = 0;
+    var uniq = {}, fullSet = {};
     VIEW.forEach(function(r){
-      uniq[(r.base || r.name)] = 1;
-      if (r.kind === "cdn" || ((r.surahs || []).length >= 114)) fullN++;
+      var b = (r.base || r.name); uniq[b] = 1;
+      if (r.kind === "cdn" || ((r.surahs || []).length >= 114)) fullSet[b] = 1;
     });
-    var nq = Object.keys(uniq).length;
+    var nq = Object.keys(uniq).length, fullN = Object.keys(fullSet).length;
     recQ.placeholder = "ابحث باسم القارئ… (" + nq + " قارئ)";
-    recHint.textContent = nq + " قارئ · " + fullN + " تلاوة كاملة (١١٤ سورة)" + (SHOWN < VIEW.length ? " · اسحب لتحميل الباقي" : "");
+    recHint.textContent = nq + " قارئ · منهم " + fullN + " بمصحف كامل (١١٤ سورة)" + (SHOWN < VIEW.length ? " · اسحب لتحميل الباقي" : "");
   }
   function applyFilter(){
     var q = norm(recQ.value);
