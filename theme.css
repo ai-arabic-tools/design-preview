@@ -599,3 +599,9 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
   .hero .sitenav .themebtn{padding:0 8px !important; font-size:11px !important; gap:4px !important}
   .hero .sitenav .themebtn .dot{width:10px; height:10px}
 }
+
+/* round 34 */
+@media (max-width:640px){
+  .hero .sitenav{padding-inline:12px !important; flex-wrap:wrap !important; row-gap:4px !important}
+  .hero .sitenav .themetoggle{flex:0 0 auto}
+}
