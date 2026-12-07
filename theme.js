@@ -28,6 +28,8 @@
       if (t) u.searchParams.set('theme', t); else u.searchParams.delete('theme');
       history.replaceState(null, '', u.pathname + (u.search || '') + u.hash);
     } catch (e) {}
+    var hero = document.querySelector('.hero');
+    if (hero) { hero.style.backgroundColor = 'var(--surface)'; hero.style.backgroundImage = 'none'; }
     var btn = document.querySelector('.themebtn .tlabel');
     if (btn) {
       var name = (THEMES.filter(function (x) { return x[0] === t; })[0] || ['', 'تلقائي'])[1];
