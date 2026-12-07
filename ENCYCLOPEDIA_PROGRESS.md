@@ -3,11 +3,11 @@
 ملف يتحدّث تلقائيًا مع كل بناء من `gen_progress.py`، عشان أي حد يكمّل بعد كده يبدأ من نفس النقطة.
 
 - صفحات الأدوات الكلية: **212**
-- صفحات على قالب الموسوعة: **153**
-- صفحات باقية: **59**
-- آخر كوميت مدفوع على الدومين (اللي بيتبني منه الموقع): `b145945 enc: connectedpapers, deepseek`
+- صفحات على قالب الموسوعة: **157**
+- صفحات باقية: **55**
+- آخر كوميت مدفوع على الدومين (اللي بيتبني منه الموقع): `10940ab docs: stamp live commit c1ada6d`
 
-## ١) الصفحات اللي خلصت (153)
+## ١) الصفحات اللي خلصت (157)
 
 الصفحة بتتحسب خلصت لما يكون فيها بلوك `<!--ENC-->` من `build_enc.py`، وكل واحدة منها اتقاست على ٣٧٥ و١٢٨٠ بعد ما البناء خلص.
 
@@ -17,6 +17,7 @@ aider
 aistudio
 apify
 arxiv
+asana
 assemblyai
 audacity
 auphonic
@@ -30,6 +31,7 @@ cartesia
 chatgpt
 claude
 cleanup
+clickup
 clipchamp
 clipdrop
 coda
@@ -101,6 +103,8 @@ mstranslator
 mural
 n8n
 napkin
+nightcafe
+notion
 notta
 obs
 obsidian
@@ -167,12 +171,11 @@ xodo
 zencastr
 ```
 
-## ٢) الصفحات الباقية (59)
+## ٢) الصفحات الباقية (55)
 
 ```
 adobe-podcast
 animoto
-asana
 bardeen
 bear
 bolt
@@ -180,7 +183,6 @@ boomy
 canva
 carrd
 characterai
-clickup
 codeformer
 craiyon
 cursor
@@ -203,8 +205,6 @@ mailerlite
 make
 metaai
 mubert
-nightcafe
-notion
 novoresume
 onlyoffice
 padlet
@@ -233,6 +233,11 @@ zohoprojects
 
 ## ٣) أدوات مستبعدة وليه
 
+- `onlyoffice`: صفحة أسعار ONLYOFFICE مكتوب فيها «FREE for users and guests» من غير حدود واضحة للخطة المجانية.
+- `adobe-podcast`: صفحة Adobe Podcast Enhance مفيهاش أي تفاصيل أسعار أو حدود في النص.
+- `hatchful`: wix.com/logo/maker بقى بيعرض منتج اسمه Wixel، فالصفحة مش عن hatchful.
+- `metaai`: الأرقام على meta.ai شكلها إجماليات سنوية من غير ربط واضح بالخطط.
+- `characterai`: صفحة الأسعار character.ai راجعة فاضية من الأرقام.
 - `cursor`: صفحة cursor.com/pricing بقت بتعرض خطط Grok وأسماء منتجات مختلفة، فهوية المنتج غير واضحة.
 - `bear`: صفحة الأسعار bear.app/pricing راجعة 404.
 - `freepik`: صفحة الأسعار freepik.com/prices راجعة 404.
