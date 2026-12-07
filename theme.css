@@ -451,3 +451,43 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
   .cmp td:first-child::before{content:""; flex:0 0 0}
   .cmp td small{color:var(--muted)}
 }
+
+/* ===== round 16: mobile usability pass ===== */
+@media (max-width:640px){
+  /* 1. theme pill: fixed, same spot on every page, never off-screen */
+  .themetoggle{position:fixed !important; left:12px !important; right:auto !important; bottom:14px !important; top:auto !important; z-index:95 !important; margin:0 !important}
+  .themebtn{min-height:44px !important; padding:0 14px !important}
+  .themepanel{position:absolute !important; bottom:52px !important; top:auto !important; left:0 !important; right:auto !important; max-width:min(90vw,300px) !important}
+
+  /* 2. hero + filters compressed so a tool card lands in the first screen */
+  .hero{padding-block:14px 10px !important}
+  .hero h1{font-size:clamp(18px,5vw,24px) !important; margin:0 0 6px !important}
+  .hero .sub{font-size:12.5px !important; line-height:1.6 !important; margin:0 0 10px !important}
+  .hero .stats{gap:6px !important; margin:0 !important}
+  .stat{padding:6px 8px !important}
+  .stat b{font-size:13px !important}
+  .stat span{font-size:10.5px !important}
+  .sitenav{font-size:12px !important; margin:8px 0 0 !important}
+  .qlink{font-size:11.5px !important; padding:6px 10px !important}
+  .layout{margin-top:10px !important; gap:10px !important}
+  .side{padding:10px !important; gap:8px !important}
+  .side .searchrow .seg{grid-template-columns:repeat(4,1fr) !important; gap:4px}
+  .side .chips{flex-wrap:nowrap !important; overflow-x:auto !important; max-height:none !important; padding-bottom:4px; -webkit-overflow-scrolling:touch}
+  .side .chips .chip{flex:0 0 auto}
+
+  /* 3. touch targets >= 44px */
+  .chip,.seg-btn,.go,.qlink,.themebtn,.titem,.recitem,.filters2 select,.side .report{min-height:44px !important; display:inline-flex; align-items:center}
+  .seg-btn{justify-content:center}
+  .chip{padding:0 14px !important}
+  .go{min-width:96px; justify-content:center}
+
+  /* 4. cheap rendering of 211 cards */
+  .card{content-visibility:auto; contain-intrinsic-size:346px 346px}
+}
+
+/* filter drawer button (mobile) */
+.filterbtn{display:none}
+@media (max-width:640px){
+  .filterbtn{display:inline-flex; align-items:center; justify-content:center; min-height:44px; border:1px solid var(--line-strong); background:var(--surface-2); color:var(--ink); border-radius:12px; font:inherit; font-size:14px; font-weight:700}
+  .side.collapsed .chips,.side.collapsed .filters2{display:none !important}
+}

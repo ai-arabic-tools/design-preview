@@ -119,4 +119,24 @@
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', arm); else arm();
     setTimeout(arm, 1200);
   }
+
+  // mobile filter drawer: collapse chips + selects behind one button
+  (function () {
+    if (window.innerWidth > 640) return;
+    var side = document.querySelector('.side');
+    var chips = side && side.querySelector('#chips');
+    var f2 = side && side.querySelector('.filters2');
+    if (!side || !chips || !f2) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'filterbtn';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.textContent = 'فلتر';
+    side.insertBefore(btn, chips);
+    side.classList.add('collapsed');
+    btn.addEventListener('click', function () {
+      var open = side.classList.toggle('collapsed');
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  })();
 })();
