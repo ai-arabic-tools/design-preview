@@ -491,3 +491,13 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
   .filterbtn{display:inline-flex; align-items:center; justify-content:center; min-height:44px; border:1px solid var(--line-strong); background:var(--surface-2); color:var(--ink); border-radius:12px; font:inherit; font-size:14px; font-weight:700}
   .side.collapsed .chips,.side.collapsed .filters2{display:none !important}
 }
+
+/* ===== round 17: drawer must actually hide, hero shorter on phones ===== */
+@media (max-width:640px){
+  .side.collapsed .chips,.side.collapsed .filters2{display:none !important}
+  .side:not(.collapsed) .filterbtn{background:var(--accent-soft) !important; color:var(--accent-ink) !important}
+  .hero .stats{display:none !important}
+  .hero .sub{max-height:3.2em; overflow:hidden}
+  .sitenav{margin:6px 0 0 !important}
+  .qlink{display:inline-flex; margin-top:6px !important}
+}
