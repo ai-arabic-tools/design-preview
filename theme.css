@@ -405,3 +405,13 @@ html[data-theme="gold"] .themebtn .dot{background:#c9a227}
 .card .limits{display:block !important; overflow:hidden !important; max-height:calc(1.55em * 2 + 12px) !important; line-height:1.55 !important}
 .card .limits::after{content:""; display:block}
 .card .desc{display:block !important; overflow:hidden !important; max-height:calc(1.55em * 2); line-height:1.55 !important}
+
+/* ===== round 12: equal-height cards, clean ellipsis, pinned footer ===== */
+.grid{align-items:stretch !important}
+.card{height:346px !important; min-height:346px !important; overflow:hidden !important; display:flex !important; flex-direction:column !important}
+.card .card-top{flex:0 0 auto}
+.card .desc{flex:0 0 auto; display:-webkit-box !important; -webkit-line-clamp:2 !important; -webkit-box-orient:vertical !important; overflow:hidden !important; max-height:none !important; text-overflow:ellipsis}
+.card .limits{flex:0 0 auto; display:-webkit-box !important; -webkit-line-clamp:2 !important; -webkit-box-orient:vertical !important; overflow:hidden !important; max-height:none !important; text-overflow:ellipsis}
+.card .meta-row{flex:0 0 auto; margin-top:auto !important}
+.card .card-foot{flex:0 0 auto; margin-top:6px !important}
+@media (max-width:640px){.card{height:auto !important; min-height:0 !important}}
